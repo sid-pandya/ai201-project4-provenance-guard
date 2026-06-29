@@ -418,11 +418,3 @@ what I revised or overrode:
    logged. I added the eligibility rule (block appeals on `likely_human` content) and a
    duplicate-appeal guard, both returning `409`, so the workflow can't be abused or produce
    nonsensical "appealing a human verdict" states.
-
----
-
-## Deferred — stretch features
-
-Not implemented in this required build; the architecture leaves room for each (see
-[`planning.md`](planning.md#deferred--stretch-features-future-phase)): ensemble of 3+ signals,
-an analytics dashboard over the audit log, a provenance certificate, and multi-modal support.
